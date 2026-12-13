@@ -88,7 +88,7 @@ rss_subscribe:
 # SMTP 配置
 # 说明：用于上方邮件相关功能。如果不使用邮件功能，可关闭 email_push 和 rss_subscribe。
 smtp:
-  email: notify@liushen.fun
+  email: Reminder@linux-qitong.top
   server: smtp.exmail.qq.com
   port: 465
   use_tls: true
